@@ -98,11 +98,11 @@ const riza = {
 
 <div align="center">
 
-| 🌟 Project | 📝 Description | 🛠️ Stack |
-|:----------:|:---------------|:--------:|
-| [**Token Portfolio Dashboard**](https://github.com/rizaahmad25/token-portfolio-dashboard) | A sleek dashboard to track, analyze, and visualize your crypto portfolio across multiple chains with real-time price updates and DeFi position tracking. | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| [**DEX Swap Calculator**](https://github.com/rizaahmad25/dex-swap-calculator) | Calculate optimal swap routes and estimate slippage across major DEXs. Find the best rates and save on gas with smart routing. | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) |
-| [**Crypto Price Tracker**](https://github.com/rizaahmad25/crypto-price-tracker) | Real-time cryptocurrency price tracking with historical data, alerts, and market insights. Never miss a market move. | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| 🌟 Project | 📝 Description | 🛠️ Stack | 🔗 Demo |
+|:----------:|:---------------|:--------:|:-------:|
+| [**Token Portfolio Dashboard**](https://github.com/rizaahmad25/token-portfolio-dashboard) | Real-time crypto portfolio tracker with P&L analytics, multi-currency support, and CoinGecko API integration. | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) | [🚀 Live](https://rizaahmad25.github.io/token-portfolio-dashboard/) |
+| [**DEX Swap Calculator**](https://github.com/rizaahmad25/dex-swap-calculator) | Uniswap V2 AMM simulation with MetaMask wallet integration, real-time prices, and price impact analysis. | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![ethers](https://img.shields.io/badge/ethers.js-2B6CB0?style=flat-square&logo=ethereum&logoColor=white) | [🚀 Live](https://rizaahmad25.github.io/dex-swap-calculator/) |
+| [**Crypto Price Tracker**](https://github.com/rizaahmad25/crypto-price-tracker) | Real-time cryptocurrency price tracking with market analytics, search, and multi-currency support. Zero dependencies. | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🚀 Live](https://rizaahmad25.github.io/crypto-price-tracker/) |
 
 </div>
 
